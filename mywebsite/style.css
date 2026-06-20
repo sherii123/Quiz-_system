@@ -1,0 +1,40 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+
+body{
+    font-family: Arial;
+    text-align: center;
+    
+}
+header{
+    background:#60c6ee;
+    padding: 10px;    
+}
+div{
+    height: 250px;
+    margin-top: 60px;
+}
+  img{
+    height: 300px;
+    width: 300px;
+   margin-bottom: 280px;
+  }
+
+nav a{
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+   
+   }
+
+footer{
+    background:grey;
+    height: 100px;
+   
+    
+}
